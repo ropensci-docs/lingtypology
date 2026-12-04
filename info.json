@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "92d5d250e4b6c8be57aa6ad806e50c27a0071134",
+    "author": "George Moroz <agricolamz@gmail.com>",
+    "time": "2026-12-04T11:10:37Z",
+    "files": 3,
+    "merge": false,
+    "message": "small update for CRAN\n"
+  },
+  "repo": "https://github.com/ropensci/lingtypology",
+  "pkg": "lingtypology",
+  "time": "2026-12-04T12:42:46Z"
+}
